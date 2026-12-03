@@ -45,3 +45,7 @@ En el repositorio donde corre Atta, pide algo como «crear ticket para atta: …
    ese gesto es el que autoriza a la fábrica a trabajar y gastar.
 
 Requiere [`gh`](https://cli.github.com/) autenticado con una cuenta que tenga acceso al repositorio.
+
+## Licencia
+
+[MIT](LICENSE).

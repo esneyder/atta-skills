@@ -1,6 +1,7 @@
 ---
 name: atta-ticket
 description: "Trigger: crear ticket para atta, issue para la fábrica, planear tarea para atta, atta ticket. Turn a planning conversation into a GitHub issue the Atta colony can build."
+license: MIT
 metadata:
   author: esneyder
   version: "1.0"
