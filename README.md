@@ -60,6 +60,14 @@ la skill arma primero un plan con [`assets/plan.md`](skills/atta-ticket/assets/p
 
 No hay un campo de prioridad: el orden lo dan las dependencias y, si empatan, el número de issue.
 
+### Decisiones tomadas
+
+Cada issue lleva una sección `## Decisiones tomadas`: dependencias nuevas con su versión, qué pasa
+con los datos que ya existen (sobrescribir, conservar o fallar) y las herramientas externas con su
+versión. La skill no crea el issue mientras una de esas decisiones siga abierta: cada decisión que
+la fábrica no puede tomar sola termina en `needs-human`. Las notas nombran archivos concretos de
+este repo; una referencia ambigua a otro repo hace que la Exploradora rechace o pregunte.
+
 Requiere [`gh`](https://cli.github.com/) autenticado con una cuenta que tenga acceso al repositorio.
 
 ## Licencia

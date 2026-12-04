@@ -4,7 +4,7 @@ description: "Trigger: crear ticket para atta, issue para la fábrica, planear t
 license: MIT
 metadata:
   author: esneyder
-  version: "2.0"
+  version: "2.1"
 ---
 
 ## Activation Contract
@@ -34,6 +34,15 @@ issue exists. Pick the mode:
 - Never create, label or edit an issue without showing the final draft (or the whole plan) and
   getting an explicit yes. Never add the queue label (`atta`) or move a board card to «Ready»
   unless the person says so in this conversation: that gesture authorizes the factory to spend.
+- Resolve product decisions before the issue exists and write them in `## Decisiones tomadas`:
+  new dependencies (package and minimum version, or none), what happens to existing data (a file,
+  record or field that already exists is overwritten, kept, or fails with «…»), and external tools
+  with their version and how they are installed or invoked. An open one is a question for the
+  person, never something the factory should decide: each one left open escalates the job to a
+  human.
+- Notes and context name concrete paths of this repository (`src/app.py`, `docs/formato.md`).
+  Never point to another repository or to "the module" without its path: the Exploradora reads only
+  this repo and rejects or asks when a reference does not resolve.
 - No secrets, credentials or personal data in issues.
 
 ## Decision Gates
@@ -46,6 +55,7 @@ issue exists. Pick the mode:
 | A similar open issue exists | Show it and ask: update it, or create a new one |
 | A plan step has no clear "done" | Leave it out of the plan and name it as an open question |
 | The dependency graph has a cycle | Re-slice until it has none; never create a cycle |
+| A decision in `## Decisiones tomadas` is still open | Ask the person; do not create the issue until it is decided or explicitly out of scope |
 
 ## Execution Steps
 
