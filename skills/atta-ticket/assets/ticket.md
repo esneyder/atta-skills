@@ -10,6 +10,13 @@ prescribir la implementación.>
 3. <Opcional: otro criterio verificable.>
 4. Los tests existentes siguen pasando.
 
+## Decisiones tomadas
+
+- Dependencias nuevas: <paquete y versión mínima, o «Ninguna»>.
+- Datos existentes: <qué pasa si el archivo, registro o campo ya existe: se sobrescribe, se conserva o falla con «…»; o «No aplica»>.
+- Herramientas externas: <nombre, versión y cómo se instala o se invoca; o «Ninguna»>.
+- <Otra decisión de producto ya resuelta, si la hay.>
+
 ## Fuera de alcance
 
 - <Lo que este issue deliberadamente no hace.>
