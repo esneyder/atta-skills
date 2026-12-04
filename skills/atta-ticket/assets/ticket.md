@@ -16,4 +16,4 @@ prescribir la implementación.>
 
 ## Dependencias
 
-- <Depende de #n, o «Ninguna».>
+- <«Depende de #n» (varios, separados por coma), o «Ninguna». Atta lee esta línea: no arranca el issue hasta que esos se fusionen.>
